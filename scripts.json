@@ -1,1 +1,6 @@
-[]
+[
+  {
+    "name": "Hello Test",
+    "url": "https://raw.githubusercontent.com/SeahStar/watermelon-panel/main/samples/hello.lua"
+  }
+]
