@@ -1,5 +1,5 @@
 -- Watermelon Panel | keysystem.lua
-local SERVER_URL = "watermelon-key-worker.seahstar3.workers.dev" -- CHANGE: your Worker link, no trailing slash
+local SERVER_URL = "https://watermelon-key-worker.seahstar3.workers.dev" -- CHANGE: your Worker link, no trailing slash -- CHANGE: your Worker link, no trailing slash
 local SERVICE_ID = 40646 -- CHANGE: your Platoboost Service ID
 local KEY_FILE = "watermelon_key.txt"
 
